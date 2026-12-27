@@ -16,11 +16,4 @@
 4. **Đo đạc & Nhập/Xuất 3 định dạng:**
    - Đo chiều dài & diện tích (m², ha) theo mặt phẳng VN-2000.
    - Nhập / Xuất: AutoCAD (`.dxf` R12), Google Earth (`.kml`, `.kmz` kèm ảnh đã đóng dấu), Excel (`.csv` UTF-8).
-
-## Cách tạo file .APK miễn phí bằng GitHub (không cần cài phần mềm lập trình)
-1. Giải nén file `VN2000SurveyApp_v1.1.zip`.
-2. Đăng nhập **https://github.com** -> bấm dấu **+** góc trên phải -> **New repository** -> đặt tên (ví dụ `vn2000-survey`) -> bấm **Create repository**.
-3. Bấm dòng **uploading an existing file**.
-4. Mở vào **bên trong** thư mục `VN2000SurveyApp` (nơi thấy thư mục `.github`, `app`, file `build.gradle.kts`...) -> nhấn **Ctrl + A** để chọn toàn bộ -> kéo thả vào khung trên GitHub -> đợi tải lên xong -> bấm **Commit changes**.
-5. Chuyển sang tab **Actions** ở thanh menu trên -> đợi 3–5 phút đến khi dòng **Build VN2000 Survey APK** hiện dấu tích xanh.
-6. Bấm vào dòng đó -> kéo xuống mục **Artifacts** -> bấm **VN2000-Survey-APK** để tải file `.zip` chứa `VN2000_Survey_v1.1.apk`, chép vào điện thoại Android và bấm cài đặt!
+Made in Duy Phan 0967.191.189
