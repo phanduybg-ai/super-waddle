@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0D47A1</color>
+    <color name="primary_dark">#002171</color>
+    <color name="accent">#FF6F00</color>
+    <color name="hud_bg">#CC101820</color>
+    <color name="bar_bg">#F2101820</color>
+    <color name="tracking_red">#D32F2F</color>
+    <color name="measure_orange">#E65100</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_muted">#CFD8DC</color>
+</resources>
